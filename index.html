@@ -1,38 +1,46 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link rel="stylesheet" href="./src/style.css">
-    <title>Title</title>
-    <style>
-    *{box-sizing:border-box}
-    body{margin:0;padding:48px 20px;font-family:system-ui,"Noto Sans KR",sans-serif;line-height:1.7;color:#0f172a;max-width:720px;margin-inline:auto}
-    h1{margin:0 0 16px;font-size:36px;letter-spacing:-.02em}
-    p{margin:12px 0}
-    p>a{display:block;padding:12px 14px;border-radius:12px;border:1px solid #e5e7eb;background:#f8fafc;color:#0f172a;text-decoration:none}
-    p>a:hover{background:#eef2ff}
-    p:first-of-type a{display:inline;padding:0;border:0;background:none}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Title</title>
+
+
+  <link rel="stylesheet" href="./src/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    html { font-family: "Noto Serif KR", serif; }
+    body { margin: 0; font-size: 18px; line-height: 1.9; background:#F7F4ED; }
+
+    .hero{ min-height: 90vh; display:grid; place-items:center; padding:24px; }
+    .title-row{ display:flex; align-items:baseline; gap:12px; }
+    .title{ font-weight:700; font-size:clamp(48px,10vw,100px); line-height:1.1; margin:0; }
+    .hanja{ font-weight:500; font-size:clamp(18px,3.5vw,28px); letter-spacing:1px; opacity:.9; }
+
+    .next{
+      position: fixed; right: 20px; bottom: 20px;
+      font-size: 14px; font-weight: 500;
+      text-decoration: none; color:#2a2a2a;
+      border-bottom:1px solid currentColor; padding-bottom:2px;
+    }
   </style>
 </head>
-
-
 <body>
-    <h1>애증</h1>
-    <p>K는 오랫동안 미술을 했다. 그런데도 자주 물었다. 내가 맞는 길을 가는 걸까?</p>
-   <p>
-    <a href="kthinks.html">K가 미술을 놓지못한 이유</a>
-   </p>  
-   <p>
-    <a href="student.html">미대생 K</a>
-   </p>
-   <p>
-    <a href="talk.html">대화</a>
-   </p>
-   
+  <main class="hero">
+    <div class="title-row">
+      <h1 class="title">애증</h1>
+      <span class="hanja">(愛憎)</span>
+    </div>
+    
+  </main>
 
-    <script type="module" src="/src/main.js"></script>
+   <a href="page2.html" class="img-link">
+    <img id="image1" src="./src/art.PNG" alt="작품 이미지">
+
+  <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>
